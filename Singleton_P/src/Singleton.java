@@ -1,7 +1,5 @@
 import config.DatabaseConnection;
 
-import javax.xml.crypto.Data;
-
 class Singleton {
 
     void main(String[] args) {
